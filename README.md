@@ -22,6 +22,23 @@ This project focuses on detecting fake news using Python and Machine Learning te
 - Machine Learning
 - Jupyter Notebook
 
+
+## 🤖 Machine Learning Model
+
+This project uses:
+
+- TF-IDF Vectorizer for text feature extraction.
+- Passive Aggressive Classifier for fake news classification.
+- Scikit-learn for machine learning.
+- Train-test split for model evaluation.
+
+## 📚 Python Libraries
+
+- NumPy
+- Pandas
+- Scikit-learn
+- Regular Expressions (re)
+- 
 ## 🚀 Project Goals
 
 - Learn practical Machine Learning concepts.
