@@ -1,12 +1,13 @@
-Fake News Detection Using Machine Learning
+
+# 📰 Fake News Detection Using Machine Learning
 
 A Machine Learning project that detects whether a news article is Real or Fake using Natural Language Processing (NLP).
 
-About the Project
+## 📌 About the Project
 
 This project uses Python and Machine Learning to classify news articles as Real News or Fake News.
 
-Technologies Used
+## 🛠️ Technologies Used
 
 - Python
 - NumPy
@@ -15,24 +16,24 @@ Technologies Used
 - Natural Language Processing (NLP)
 - TF-IDF Vectorization
 
-Machine Learning Algorithm
+## 🤖 Machine Learning Algorithm
 
 - Passive Aggressive Classifier
 
-Dataset
+## 📂 Dataset
 
 - True.csv
 - Fake.csv
 
-Add the original dataset source here.
+**Dataset Source:** Add the original dataset source here.
 
-Model Accuracy
+## 📊 Model Accuracy
 
-99.48% (reported test accuracy)
+**99.48%** (Reported test accuracy)
 
 Note: Performance should be further validated using precision, recall, F1-score, duplicate checks and independent test data.
 
-How It Works
+## ⚙️ How It Works
 
 1. Load the news dataset.
 2. Clean and preprocess text.
@@ -40,13 +41,15 @@ How It Works
 4. Train the Machine Learning model.
 5. Predict whether news is Real or Fake.
 
-Project Developer
+## 👨‍💻 Project Developer
 
-Ritik Kumar Tiwari
+**Ritik Kumar Tiwari**
 
 B.Tech CSE (Artificial Intelligence) Student
 
-GitHub: https://github.com/ritiktiwari0591-stack
+- GitHub: [ritiktiwari0591-stack](https://github.com/ritiktiwari0591-stack)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/ritik-tiwari-178863415/)
 
-LinkedIn: https://www.linkedin.com/in/ritik-tiwari-178863415/
+---
 
+⭐ If you find this project interesting, feel free to explore the repository!
